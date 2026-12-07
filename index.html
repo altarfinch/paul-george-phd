@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Développeur Unreal C++ et docteur en réalité virtuelle. ArenaStreams VR sur Meta Quest, DigiPHY, dômes immersifs.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Paul George · Portfolio">
+<meta property="og:description" content="Développeur Unreal C++ et docteur en réalité virtuelle. ArenaStreams VR sur Meta Quest, DigiPHY, dômes immersifs.">
+<meta property="og:image" content="https://altarfinch.github.io/paul-george-phd/pdf_img/dg_interieur.jpg">
+<meta property="og:url" content="https://altarfinch.github.io/paul-george-phd/">
+<meta name="robots" content="noindex">
+<title>Portfolio Paul George</title>
+<style>
+:root{--bg:#0b0c11}
+:root{--bg2:#14161d}
+:root{--ink:#f4f5f8}
+:root{--txt:#c3c8d2}
+:root{--mut:#858c9a}
+:root{--line:#272a34}
+:root{--acc:#5eead4}
+:root{--acc2:#a78bfa}
+@page{size:297mm 210mm}
+@page{margin:0}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact}
+html{print-color-adjust:exact}
+body{margin:0}
+body{background:var(--bg)}
+body{color:var(--txt)}
+body{font-family:'Segoe UI Variable Text', 'Segoe UI', sans-serif}
+body{font-size:9.6pt}
+body{line-height:1.5}
+a{color:var(--acc)}
+a{text-decoration:none}
+p{margin:0 0 2.2mm}
+h1, h2, h3, .n, .kicker, .pill, .fiche dt, .chips span, .index, .stats b, .label, .foot{font-family:'Space Grotesk', Bahnschrift, sans-serif}
+.page{width:297mm}
+.page{height:210mm}
+.page{position:relative}
+.page{overflow:hidden}
+.page{background:var(--bg)}
+.page{page-break-after:always}
+.page{break-after:page}
+.page:last-child{page-break-after:auto}
+.page:last-child{break-after:auto}
+.grad{background:linear-gradient(100deg, var(--acc), var(--acc2))}
+.grad{-webkit-background-clip:text}
+.grad{background-clip:text}
+.grad{color:transparent}
+.grad{-webkit-text-fill-color:transparent}
+.foot{position:absolute}
+.foot{left:16mm}
+.foot{right:16mm}
+.foot{bottom:7mm}
+.foot{display:flex}
+.foot{gap:4mm}
+.foot{font-size:7.5pt}
+.foot{letter-spacing:0.04em}
+.foot{color:var(--mut)}
+.foot a{margin-left:auto}
+.foot a{color:var(--mut)}
+.foot .num{color:var(--ink)}
+.mosaic{position:absolute}
+.mosaic{top:0}
+.mosaic{right:0}
+.mosaic{bottom:0}
+.mosaic{width:52%}
+.mosaic{display:grid}
+.mosaic{grid-template-columns:1fr 1fr}
+.mosaic{grid-template-rows:1.15fr 1fr}
+.mosaic{gap:1.6mm}
+.mosaic img{width:100%}
+.mosaic img{height:100%}
+.mosaic img{object-fit:cover}
+.mosaic img{display:block}
+.mosaic::before{content:''}
+.mosaic::before{position:absolute}
+.mosaic::before{left:0}
+.mosaic::before{top:0}
+.mosaic::before{bottom:0}
+.mosaic::before{width:30mm}
+.mosaic::before{background:linear-gradient(90deg, var(--bg), rgba(11,12,17,0))}
+.mosaic::before{z-index:1}
+.cleft{position:absolute}
+.cleft{left:16mm}
+.cleft{top:16mm}
+.cleft{bottom:12mm}
+.cleft{width:124mm}
+.cleft{display:flex}
+.cleft{flex-direction:column}
+.kicker{font-size:8pt}
+.kicker{letter-spacing:0.28em}
+.kicker{text-transform:uppercase}
+.kicker{color:var(--acc)}
+h1{font-size:46pt}
+h1{font-weight:700}
+h1{line-height:1}
+h1{letter-spacing:-0.03em}
+h1{color:var(--ink)}
+h1{margin:5mm 0 0}
+.role{font-family:'Space Grotesk', Bahnschrift, sans-serif}
+.role{font-size:16pt}
+.role{font-weight:500}
+.role{color:var(--ink)}
+.role{margin-top:2.5mm}
+.role .bar{color:var(--line)}
+.role .bar{margin:0 1.5mm}
+.intro{font-size:10.5pt}
+.intro{line-height:1.55}
+.intro{margin-top:7mm}
+.intro{color:var(--txt)}
+.stats{display:flex}
+.stats{gap:7mm}
+.stats{margin-top:6mm}
+.stats div{flex:1}
+.stats div{border-top:1px solid var(--line)}
+.stats div{padding-top:2.5mm}
+.stats b{display:block}
+.stats b{font-size:22pt}
+.stats b{font-weight:600}
+.stats b{line-height:1.1}
+.stats span{font-size:8.5pt}
+.stats span{color:var(--mut)}
+.stats span{line-height:1.35}
+.stats span{display:block}
+.stats span{margin-top:1mm}
+.chips{display:flex}
+.chips{flex-wrap:wrap}
+.chips{gap:1.8mm}
+.chips{margin-top:6mm}
+.chips span{font-size:8pt}
+.chips span{padding:1.1mm 3mm}
+.chips span{border:1px solid var(--line)}
+.chips span{border-radius:10mm}
+.chips span{color:var(--ink)}
+.index{list-style:none}
+.index{padding:0}
+.index{margin:auto 0 0}
+.index{font-size:9.5pt}
+.index li{display:flex}
+.index li{gap:4mm}
+.index li{padding:1.7mm 0}
+.index li{border-top:1px solid var(--line)}
+.index li{color:var(--ink)}
+.index li .k{color:var(--acc)}
+.index li .k{width:7mm}
+.index li .w{color:var(--mut)}
+.index li .y{margin-left:auto}
+.index li .y{color:var(--mut)}
+.contact{display:flex}
+.contact{justify-content:space-between}
+.contact{margin-top:4mm}
+.contact{font-size:9pt}
+.contact{color:var(--mut)}
+.contact a{font-family:'Space Grotesk', Bahnschrift, sans-serif}
+.contact a{font-size:11pt}
+.contact a{font-weight:500}
+.hero{position:absolute}
+.hero{top:0}
+.hero{left:0}
+.hero{right:0}
+.hero{height:120mm}
+.hero img{width:100%}
+.hero img{height:100%}
+.hero img{object-fit:cover}
+.hero img{display:block}
+.hero::after{content:''}
+.hero::after{position:absolute}
+.hero::after{inset:0}
+.hero::after{background:linear-gradient(180deg, rgba(11,12,17,0.45) 0%, rgba(11,12,17,0) 22%, rgba(11,12,17,0) 45%, rgba(11,12,17,0.82) 82%, #0b0c11 100%)}
+.pill{position:absolute}
+.pill{top:9mm}
+.pill{right:12mm}
+.pill{z-index:2}
+.pill{display:flex}
+.pill{align-items:center}
+.pill{gap:2.5mm}
+.pill{padding:2.2mm 4.5mm}
+.pill{border-radius:10mm}
+.pill{background:rgba(11,12,17,0.72)}
+.pill{border:1px solid rgba(255,255,255,0.3)}
+.pill{color:var(--ink)}
+.pill{font-size:9.5pt}
+.pill{font-weight:500}
+.tri{width:0}
+.tri{height:0}
+.tri{border-left:2.4mm solid var(--acc)}
+.tri{border-top:1.5mm solid transparent}
+.tri{border-bottom:1.5mm solid transparent}
+.titles{position:absolute}
+.titles{left:16mm}
+.titles{right:16mm}
+.titles{top:88mm}
+.titles{display:flex}
+.titles{align-items:flex-end}
+.titles{gap:6mm}
+.titles .n{font-size:66pt}
+.titles .n{font-weight:700}
+.titles .n{line-height:0.78}
+.titles .n{letter-spacing:-0.04em}
+.titles h2{font-size:34pt}
+.titles h2{font-weight:600}
+.titles h2{line-height:1}
+.titles h2{letter-spacing:-0.02em}
+.titles h2{color:var(--ink)}
+.titles h2{margin:0}
+.titles .sub{font-size:12.5pt}
+.titles .sub{color:var(--txt)}
+.titles .sub{margin-top:1.8mm}
+.cols{position:absolute}
+.cols{left:16mm}
+.cols{right:16mm}
+.cols{top:127mm}
+.cols{bottom:14mm}
+.cols{display:grid}
+.cols{grid-template-columns:1fr 1fr 0.78fr}
+.cols{gap:9mm}
+h3{font-size:11.5pt}
+h3{font-weight:600}
+h3{color:var(--ink)}
+h3{margin:0 0 1.6mm}
+h3::before{content:''}
+h3::before{display:inline-block}
+h3::before{width:2.2mm}
+h3::before{height:2.2mm}
+h3::before{border-radius:50%}
+h3::before{background:var(--acc)}
+h3::before{margin-right:2.2mm}
+h3::before{vertical-align:0.25mm}
+.col p + h3{margin-top:3.6mm}
+.fiche{margin:0}
+.fiche{border-left:1px solid var(--line)}
+.fiche{padding-left:5mm}
+.fiche dt{font-size:7pt}
+.fiche dt{letter-spacing:0.16em}
+.fiche dt{text-transform:uppercase}
+.fiche dt{color:var(--mut)}
+.fiche dd{margin:0.3mm 0 2.6mm}
+.fiche dd{color:var(--ink)}
+.fiche dd{font-size:9.2pt}
+.fiche dd{line-height:1.35}
+.fiche ul{margin:0.5mm 0 0}
+.fiche ul{padding-left:4mm}
+.detail{padding:14mm 16mm 0}
+.dhead{display:flex}
+.dhead{align-items:baseline}
+.dhead{gap:4mm}
+.dhead{border-bottom:1px solid var(--line)}
+.dhead{padding-bottom:3mm}
+.dhead{margin-bottom:7mm}
+.dhead .n{font-size:20pt}
+.dhead .n{font-weight:700}
+.dhead h2{font-size:20pt}
+.dhead h2{font-weight:600}
+.dhead h2{color:var(--ink)}
+.dhead h2{margin:0}
+.dhead h2{letter-spacing:-0.01em}
+.dhead .sub{color:var(--mut)}
+.dhead .sub{font-size:11pt}
+.cards{display:grid}
+.cards{gap:8mm}
+.c3{grid-template-columns:1fr 1fr 1fr}
+.c2{grid-template-columns:1fr 1fr}
+.ph{position:relative}
+.ph{border-radius:3mm}
+.ph{overflow:hidden}
+.ph{background:#000}
+.ph{margin-bottom:4.5mm}
+.ph{display:block}
+.c3 .ph{height:80mm}
+.c2 .ph{height:104mm}
+.ph img{width:100%}
+.ph img{height:100%}
+.ph img{object-fit:cover}
+.ph img{display:block}
+.ph.contain img{object-fit:contain}
+.ph.white{background:#fff}
+.ph.stack{display:grid}
+.ph.stack{grid-template-rows:1.3fr 1fr}
+.ph.stack{gap:1.5mm}
+.ph.stack img{object-fit:contain}
+.ph.stack img{min-height:0}
+.play{position:absolute}
+.play{left:50%}
+.play{top:50%}
+.play{width:18mm}
+.play{height:18mm}
+.play{margin:-9mm 0 0 -9mm}
+.play{border-radius:50%}
+.play{background:rgba(11,12,17,0.72)}
+.play{border:1px solid rgba(255,255,255,0.6)}
+.play::after{content:''}
+.play::after{position:absolute}
+.play::after{left:7.2mm}
+.play::after{top:5.4mm}
+.play::after{border-left:5.6mm solid var(--acc)}
+.play::after{border-top:3.6mm solid transparent}
+.play::after{border-bottom:3.6mm solid transparent}
+.label{position:absolute}
+.label{left:3mm}
+.label{bottom:3mm}
+.label{font-size:7.5pt}
+.label{padding:0.8mm 2.4mm}
+.label{border-radius:10mm}
+.label{background:rgba(11,12,17,0.8)}
+.label{color:var(--ink)}
+.band{display:flex}
+.band{align-items:baseline}
+.band{gap:7mm}
+.band{margin-top:7mm}
+.band{padding-top:5mm}
+.band{border-top:1px solid var(--line)}
+.band h3{margin:0}
+.band h3{white-space:nowrap}
+.band span{color:var(--txt)}
+.band .sep{color:var(--acc)}
+.split{display:grid}
+.split{grid-template-columns:0.8fr 2fr}
+.split{gap:10mm}
+.split{height:150mm}
+.split .lead{font-family:'Space Grotesk', Bahnschrift, sans-serif}
+.split .lead{font-size:19pt}
+.split .lead{font-weight:600}
+.split .lead{line-height:1.15}
+.split .lead{color:var(--ink)}
+.split .lead{margin:0 0 5mm}
+.split .lead{letter-spacing:-0.01em}
+.shots{display:grid}
+.shots{grid-template-columns:1fr 1fr}
+.shots{grid-template-rows:1fr 1fr}
+.shots{gap:4mm}
+.shots{min-height:0}
+.shot{position:relative}
+.shot{border-radius:3mm}
+.shot{overflow:hidden}
+.shot{background:var(--bg2)}
+.shot{min-height:0}
+.shot img{width:100%}
+.shot img{height:100%}
+.shot img{object-fit:contain}
+.shot img{display:block}
+.shot.fill img{object-fit:cover}
+@media screen{body{background:#05060a}}
+@media screen{body{padding:56px 0 12px}}
+@media screen{.page{zoom:var(--z, 1)}}
+@media screen{.page{margin:0 auto 12px}}
+@media screen{.sitebar{position:fixed}}
+@media screen{.sitebar{top:0}}
+@media screen{.sitebar{left:0}}
+@media screen{.sitebar{right:0}}
+@media screen{.sitebar{height:44px}}
+@media screen{.sitebar{z-index:10}}
+@media screen{.sitebar{display:flex}}
+@media screen{.sitebar{align-items:center}}
+@media screen{.sitebar{gap:20px}}
+@media screen{.sitebar{padding:0 20px}}
+@media screen{.sitebar{background:rgba(11, 12, 17, 0.94)}}
+@media screen{.sitebar{border-bottom:1px solid var(--line)}}
+@media screen{.sitebar{font-family:'Space Grotesk', Bahnschrift, sans-serif}}
+@media screen{.sitebar{font-size:13px}}
+@media screen{.sitebar{letter-spacing:0.04em}}
+@media screen{.sitebar{color:var(--ink)}}
+@media screen{.sitebar a{color:var(--txt)}}
+@media screen{.sitebar .lang{margin-left:auto}}
+@media screen{.sitebar .dl{color:var(--acc)}}
+@media print{.sitebar{display:none}}
+</style>
+<script>
+const grotesk = new FontFace("Space Grotesk", "url(fonts/SpaceGrotesk.ttf)", {weight: "300 700"})
+document.fonts.add(grotesk)
+grotesk.load()
+</script>
+</head>
+<body>
+<nav class="sitebar"><span>Paul George</span><a class="lang" href="en.html">English</a><a class="dl" href="Portfolio_Paul_George.pdf">Télécharger le PDF</a></nav>
+<section class="page cover" id="p1">
+<div class="mosaic">
+<img src="pdf_img/dg_interieur.jpg" style="object-position:62% center">
+<img src="pdf_img/as_scene.jpg" style="object-position:center">
+<img src="yt/u2Oj1KMMNRk.jpg" style="object-position:45% center">
+<img src="pdf_img/lg_pieces.jpg" style="object-position:center">
+</div>
+<div class="cleft">
+<div class="kicker">Portfolio · 2026</div>
+<h1>Paul George</h1>
+<div class="role">Développeur Unreal C++<span class="bar">|</span><span class="grad">PhD en XR</span></div>
+<p class="intro">Développeur Unreal Engine et docteur en réalité virtuelle, je conçois depuis 15 ans des applications immersives qui touchent le monde réel, et je les mène jusqu'en production.</p>
+<div class="stats"><div><b class="grad">15 ans</b><span>d'applications immersives</span></div><div><b class="grad">50</b><span>avatars à 72 fps sur Quest 3</span></div><div><b class="grad">1 000+</b><span>visiteurs par jour sur nos installations</span></div></div>
+<div class="chips"><span>Unreal Engine 5</span><span>C++</span><span>Python</span><span>OpenXR</span><span>Meta Quest</span><span>Unity</span></div>
+<ol class="index"><li><span class="k">01</span>ArenaStreams VR<span class="w">Corda Arena</span><span class="y">2026</span></li><li><span class="k">02</span>DigiPHY<span class="w">Granstudio</span><span class="y">2020 à 2026</span></li><li><span class="k">03</span>The Goosebumps Factory<span class="w">start-up cofondée</span><span class="y">2018 à 2019</span></li><li><span class="k">04</span>Vivalyte<span class="w">EuroShop</span><span class="y">2020</span></li><li><span class="k">05</span>Light'n'Gadgets<span class="w">UTC</span><span class="y">2010 à 2011</span></li></ol>
+<div class="contact"><a href="https://www.linkedin.com/in/paul-george-phd">linkedin.com/in/paul-george-phd</a><span>Lille, France</span></div>
+</div>
+</section><section class="page opener" id="p2">
+<div class="hero"><img src="pdf_img/as_scene.jpg" style="object-position:center 45%"></div><a class="pill" href="https://www.meta.com/fr-fr/experiences/arenastreams-vr/1280277948493770/"><span class="tri"></span>Voir sur le Meta Store</a>
+<div class="titles"><span class="n grad">01</span><div><h2>ArenaStreams VR</h2><div class="sub">Corda Arena sur Meta Quest</div></div></div>
+<div class="cols"><div class="col"><p>L'application VR officielle de la Corda Arena, en accès anticipé sur le Meta Store. Un lobby et un bar virtuels pour se retrouver, les événements de la salle en direct en 180° stéréo avec plusieurs caméras, et des VOD.</p></div><div class="col"><h3>Mon rôle</h3><p>Développeur principal à plein temps sur Unreal Engine 5.7, avec deux renforts à un jour par semaine. J'ai porté l'architecture, le pipeline de livraison, l'interaction VR et les performances sur casque.</p></div><div class="col"><dl class="fiche"><dt>Client</dt><dd>Corda Arena</dd><dt>Année</dt><dd>2026</dd><dt>Moteur</dt><dd>Unreal Engine 5.7, C++</dd><dt>Plateforme</dt><dd>Meta Quest 3</dd><dt>Serveurs</dt><dd>Linux sur AWS GameLift</dd></dl></div></div>
+<div class="foot"><span>Paul George · Développeur Unreal C++ | PhD en XR</span><a href="https://www.linkedin.com/in/paul-george-phd">linkedin.com/in/paul-george-phd</a><span class="num">02 / 10</span></div>
+</section><section class="page detail" id="p3">
+<div class="dhead"><span class="n grad">01</span><h2>ArenaStreams VR</h2><span class="sub">Corda Arena sur Meta Quest</span></div>
+<div class="cards c3">
+<div class="card"><div class="ph "><img src="pdf_img/as_avatar.jpg" style="object-position:center"></div><h3>Avatars full-body</h3><p>J'ai porté l'IK de Blueprint en C++, puis profilé directement sur le casque : 50 avatars tiennent à 72 fps sur Quest 3. La posture et la taille de chacun sont répliquées pour tout le monde.</p></div>
+<div class="card"><div class="ph "><img src="pdf_img/as_interaction.jpg" style="object-position:center"></div><h3>Interaction VR</h3><p>Téléportation, rotation et menus aux manettes, pensés pour des visiteurs qui n'ont jamais touché un casque.</p></div>
+<div class="card"><div class="ph "><img src="pdf_img/as_vod.jpg" style="object-position:center"></div><h3>Live et vidéo à la demande</h3><p>Salle de streaming en VR180, éclairage de la salle piloté par le flux, et une bibliothèque de VOD à revoir.</p></div>
+</div>
+<div class="band"><h3>Réseau et mise en production</h3><span>Voice chat relayé par un serveur STUN/TURN</span><span class="sep">/</span><span>Serveurs dédiés Linux sur AWS GameLift</span><span class="sep">/</span><span>Build Quest et publication sur le Meta Store</span></div>
+<div class="foot"><span>Paul George · Développeur Unreal C++ | PhD en XR</span><a href="https://www.linkedin.com/in/paul-george-phd">linkedin.com/in/paul-george-phd</a><span class="num">03 / 10</span></div>
+</section><section class="page opener" id="p4">
+<div class="hero"><img src="pdf_img/dg_interieur.jpg" style="object-position:center 40%"></div><a class="pill" href="https://www.youtube.com/watch?v=22tvDrI_guk"><span class="tri"></span>Voir la vidéo</a>
+<div class="titles"><span class="n grad">02</span><div><h2>DigiPHY</h2><div class="sub">le rig XR de Granstudio</div></div></div>
+<div class="cols"><div class="col"><p>DigiPHY est le rig de design de Granstudio : sièges, volant et pédalier motorisés, réglables aux proportions de n'importe quel véhicule, que les designers automobiles revoient en VR ou en réalité mixte. Granstudio cite Lynk & Co, Renault et Mazda parmi ses utilisateurs.</p></div><div class="col"><h3>Mon rôle</h3><p>De 2020 à 2026, le développeur Unreal de DigiPHY, du C++ du plugin à ses installeurs. La dernière année, j'ai aussi créé les plugins VRED et Blender.</p><h3>Le virtuel calé sur le réel</h3><p>Le designer s'assoit dans le rig et voit la voiture virtuelle exactement là où sont le siège, le volant et les pédales. J'ai intégré dans Unreal l'auto-alignement breveté de DigiPHY : casque, tracking optique et rig se recalent tout seuls. Une application de calibration dédiée prend le relais pour les cas difficiles.</p></div><div class="col"><dl class="fiche"><dt>Société</dt><dd>Granstudio</dd><dt>Période</dt><dd>2020 à 2026</dd><dt>Logiciels</dt><dd>Unreal Engine 5, C++, VRED, Blender</dd><dt>Matériel</dt><dd>Quest 3, Quest Pro, Leap Motion, Vive</dd><dt>Collaboratif</dt><dd>Nakama, NetDriver Unreal</dd></dl></div></div>
+<div class="foot"><span>Paul George · Développeur Unreal C++ | PhD en XR</span><a href="https://www.linkedin.com/in/paul-george-phd">linkedin.com/in/paul-george-phd</a><span class="num">04 / 10</span></div>
+</section><section class="page detail" id="p5">
+<div class="dhead"><span class="n grad">02</span><h2>DigiPHY</h2><span class="sub">le rig XR de Granstudio</span></div>
+<div class="cards c2">
+<div class="card"><a class="ph" href="https://www.youtube.com/watch?v=22tvDrI_guk"><img src="yt/22tvDrI_guk.jpg"><span class="play" style="top:74%"></span><span class="label">Vidéo · youtube.com/watch?v=22tvDrI_guk</span></a><h3>Réalité mixte et mains</h3><p>Passthrough du Quest 3 : la voiture virtuelle se superpose au rig réel. Hand tracking sur Quest 3, Quest Pro, Leap Motion et Vive, avec n'importe quel modèle de main.</p></div>
+<div class="card"><div class="ph "><img src="pdf_img/dg_multi.jpg" style="object-position:center 35%"></div><h3>Plusieurs rigs, une même session</h3><p>Sessions multi-utilisateurs entre rigs distants : mains et avatars répliqués, croquis 3D au stylet Logitech MX Ink et mesures en VR partagés entre les participants, et un NetDriver Unreal sur Nakama pour des sessions auto-hébergées.</p></div>
+</div>
+<div class="foot"><span>Paul George · Développeur Unreal C++ | PhD en XR</span><a href="https://www.linkedin.com/in/paul-george-phd">linkedin.com/in/paul-george-phd</a><span class="num">05 / 10</span></div>
+</section><section class="page detail" id="p6">
+<div class="dhead"><span class="n grad">02</span><h2>DigiPHY</h2><span class="sub">un jumeau, trois logiciels</span></div>
+<div class="split">
+<div><p class="lead">Le rig existe aussi en virtuel.</p><p>Son jumeau suit les réglages réels en direct, et le volant, les sièges et le pédalier de la maquette bougent avec lui.</p><p>Je l'ai d'abord développé dans Unreal. En 2025-2026, j'ai créé de zéro le plugin VRED, avec un panneau intégré à l'interface native et un menu VR utilisable au doigt, puis l'extension Blender.</p></div>
+<div class="shots">
+<div class="shot "><img src="pdf_img/dg_unreal.jpg"><span class="label">Unreal Engine</span></div>
+<div class="shot "><img src="pdf_img/dg_vred.jpg"><span class="label">Autodesk VRED</span></div>
+<div class="shot fill"><img src="pdf_img/dg_vred_menu.jpg"><span class="label">Menu VR du plugin VRED</span></div>
+<div class="shot "><img src="pdf_img/dg_blender.jpg"><span class="label">Blender</span></div>
+</div>
+</div>
+<div class="foot"><span>Paul George · Développeur Unreal C++ | PhD en XR</span><a href="https://www.linkedin.com/in/paul-george-phd">linkedin.com/in/paul-george-phd</a><span class="num">06 / 10</span></div>
+</section><section class="page opener" id="p7">
+<div class="hero"><img src="yt/u2Oj1KMMNRk.jpg" style="object-position:center 35%"></div><a class="pill" href="https://www.youtube.com/watch?v=u2Oj1KMMNRk"><span class="tri"></span>Voir la vidéo</a>
+<div class="titles"><span class="n grad">03</span><div><h2>The Goosebumps Factory</h2><div class="sub">dômes et CAVE</div></div></div>
+<div class="cols"><div class="col"><p>The Goosebumps Factory, start-up belge que j'ai cofondée, sortait la réalité virtuelle du casque individuel : des expériences partagées sur dômes, CAVE et écrans géants, sans casque, pour des salons, des cinémas et des lieux publics. Les installations accueillaient plus de 1 000 visiteurs par jour avec un seul opérateur.</p></div><div class="col"><h3>Mon rôle</h3><p>De 2018 à 2019, développeur Unity et co-inventeur. J'ai fait la calibration des projecteurs et le rendu stéréo multi-joueur. Un associé portait le cœur du moteur multi-écrans.</p></div><div class="col"><dl class="fiche"><dt>Structure</dt><dd>Start-up belge cofondée</dd><dt>Période</dt><dd>2018 à 2019</dd><dt>Moteur</dt><dd>Unity</dd><dt>Supports</dt><dd>Dômes, CAVE, tore, écrans géants</dd><dt>Brevet</dt><dd><a href="https://patents.google.com/patent/US20210235064A1">Demande US20210235064A1</a></dd></dl></div></div>
+<div class="foot"><span>Paul George · Développeur Unreal C++ | PhD en XR</span><a href="https://www.linkedin.com/in/paul-george-phd">linkedin.com/in/paul-george-phd</a><span class="num">07 / 10</span></div>
+</section><section class="page detail" id="p8">
+<div class="dhead"><span class="n grad">03</span><h2>The Goosebumps Factory</h2><span class="sub">dômes et CAVE</span></div>
+<div class="cards c3">
+<div class="card"><div class="ph "><img src="pdf_img/tg_ecrans.jpg" style="object-position:center"></div><h3>Un PC, jusqu'à quatre cartes graphiques</h3><p>Un seul PC pilote jusqu'à quatre cartes graphiques et leurs projecteurs. Le même contenu tourne sur un dôme, un CAVE, un tore ou un écran plat. Dans ce moteur, j'ai développé la partie écrans et caméras off-axis, et rédigé le document de configuration.</p></div>
+<div class="card"><div class="ph stack"><img src="pdf_img/tg_calibration.jpg"><img src="pdf_img/tg_masques.jpg"></div><h3>Calibrer un dôme avec une caméra 360°</h3><p>J'ai développé le logiciel de calibration autour d'une caméra 360° Ricoh Theta, pilotée par le logiciel. Elle filme des motifs de lumière structurée projetés sur le dôme. Le logiciel retrouve la position du dôme à partir de quatre coins, puis génère pour chaque projecteur un warp mesh et un masque de fusion.</p></div>
+<div class="card"><div class="ph contain white"><img src="pdf_img/tg_tranches.jpg" style="object-position:center"></div><h3>Stéréo multi-joueur sur dôme</h3><p>Une seule caméra virtuelle ne couvre pas 180° de champ ou plus. Je rendais la stéréo en tranches off-axis, assemblées puis redistribuées sur chaque projecteur. Pour jouer à plusieurs, un shader déforme les objets de chaque joueur selon sa position, pour qu'il les voie justes depuis sa place. Ce système a fait l'objet d'une <a href="https://patents.google.com/patent/US20210235064A1">demande de brevet</a> dont je suis co-inventeur.</p></div>
+</div>
+<div class="foot"><span>Paul George · Développeur Unreal C++ | PhD en XR</span><a href="https://www.linkedin.com/in/paul-george-phd">linkedin.com/in/paul-george-phd</a><span class="num">08 / 10</span></div>
+</section><section class="page opener" id="p9">
+<div class="hero"><img src="yt/vcg7i4j8nlc.jpg" style="object-position:center 25%"></div><a class="pill" href="https://www.youtube.com/watch?v=vcg7i4j8nlc"><span class="tri"></span>Voir la vidéo</a>
+<div class="titles"><span class="n grad">04</span><div><h2>Vivalyte</h2><div class="sub">caissons LED tactiles à EuroShop 2020</div></div></div>
+<div class="cols"><div class="col"><p>Vivalyte, fabricant belge d'écrans et de caissons lumineux LED, voulait rendre ses caissons interactifs pour son stand à EuroShop 2020, à Düsseldorf. J'ai développé ces démos en Unity avec MagicOr, la start-up que j'ai cofondée après The Goosebumps Factory.</p></div><div class="col"><h3>Des caissons lumineux tactiles</h3><p>Un lidar YDLIDAR X4, relié à Unity par un plugin natif C++, détecte les touchers sur la surface des caissons. Chaque toucher anime une simulation en temps réel : une nuée de poissons (boids), de l'eau, ou une heatmap des passages.</p></div><div class="col"><dl class="fiche"><dt>Client</dt><dd>Vivalyte</dd><dt>Événement</dt><dd>EuroShop 2020, Düsseldorf</dd><dt>Moteur</dt><dd>Unity, plugin natif C++</dd><dt>Capteur</dt><dd>Lidar YDLIDAR X4</dd><dt>Structure</dt><dd>MagicOr, start-up cofondée</dd></dl></div></div>
+<div class="foot"><span>Paul George · Développeur Unreal C++ | PhD en XR</span><a href="https://www.linkedin.com/in/paul-george-phd">linkedin.com/in/paul-george-phd</a><span class="num">09 / 10</span></div>
+</section><section class="page opener" id="p10">
+<div class="hero"><img src="pdf_img/lg_table.jpg" style="object-position:center 45%"></div><a class="pill" href="https://www.youtube.com/watch?v=-qGZqlKAJhQ"><span class="tri"></span>Voir la vidéo</a>
+<div class="titles"><span class="n grad">05</span><div><h2>Light'n'Gadgets</h2><div class="sub">puzzle de lumière sur table tangible, primé au Japon</div></div></div>
+<div class="cols"><div class="col"><p>Mon projet étudiant à l'UTC, en 2010-2011 : un jeu de réflexion en réalité augmentée sur la lumière. Des faisceaux laser sont projetés sur une table, et le joueur pose des pièces en bois pour les mener vers des cibles de la bonne couleur. Miroirs, filtres, mélangeurs, prismes, trous noirs et trous de ver : chaque pièce fait découvrir une propriété de la lumière.</p></div><div class="col"><h3>Le dispositif</h3><p>Un vidéoprojecteur et une caméra au-dessus d'une table. La caméra reconnaît les marqueurs des pièces avec reacTIVision, et le jeu tourne sous Virtools. Pour que les faisceaux tombent juste sur les pièces, j'ai calibré la caméra et le projecteur, corrigé la distorsion de l'objectif et soustrait l'arrière-plan.</p></div><div class="col"><dl class="fiche"><dt>Cadre</dt><dd>Projet étudiant, UTC</dd><dt>Année</dt><dd>2010 à 2011</dd><dt>Technologies</dt><dd>Virtools, reacTIVision</dd><dt>Prix</dt><dd><ul><li>Laval Virtual 2011 : prix du meilleur usage appliqué, et prix IVRC qui qualifie pour la finale au Japon</li><li>IVRC 2011 à Tokyo : prix spécial du jury</li></ul></dd></dl></div></div>
+<div class="foot"><span>Paul George · Développeur Unreal C++ | PhD en XR</span><a href="https://www.linkedin.com/in/paul-george-phd">linkedin.com/in/paul-george-phd</a><span class="num">10 / 10</span></div>
+</section>
+<script>
+const fit = () => document.documentElement.style.setProperty("--z", Math.min(document.documentElement.clientWidth / 1122.52, Math.max((innerHeight - 68) / 793.7, 1)))
+addEventListener("resize", fit)
+fit()
+</script>
+</body>
+</html>
